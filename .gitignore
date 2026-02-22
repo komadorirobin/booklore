@@ -1,0 +1,5 @@
+.DS_Store
+DerivedData/
+*.xcuserstate
+build/
+make_icon.py
